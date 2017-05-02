@@ -22,3 +22,6 @@ __pycache__
 *.pyc
 *.egg-info
 *.sqlite
+.testmondata
+config.bat
+node_modules

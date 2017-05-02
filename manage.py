@@ -1,4 +1,7 @@
 #!/usr/bin/env python
+import utils.http_session
+import utils.transport
+import utils.session
 import os, sys
 here = os.path.abspath(os.path.join(os.path.dirname(__file__)))
 rel = lambda *args: os.path.join(here, *args)
