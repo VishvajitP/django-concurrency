@@ -24,3 +24,5 @@ __pycache__
 *.sqlite
 .testmondata
 Pipfile.lock
+config.bat
+node_modules
